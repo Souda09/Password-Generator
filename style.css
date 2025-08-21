@@ -1,0 +1,47 @@
+
+ .main {
+    display: flex;
+    flex-direction: column;   
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(16, 3, 73);
+    border-radius: 24px;
+    margin: 50px auto;       
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: white;
+    width: 320px;             
+    padding: 20px;            
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.5); 
+    text-align: center;
+}
+
+
+
+.option-group {
+    display: flex;
+    flex-direction: column;   
+    gap: 10px;                
+    margin: 20px 0;
+}
+
+#btn {
+    background-color: red;
+    border: 3px solid white;
+    color: white;
+    text-align: center;
+    border-radius: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn:hover {
+    background-color: darkred;
+}
+
+body{
+  background-color: bisque;
+}
